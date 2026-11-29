@@ -2,6 +2,8 @@
 
 [Download OpenMaps I2 Pack Builder for Windows](https://github.com/Asparaguss/Instinct-2-Maps/releases/latest/download/OpenMaps-I2-Pack-Builder.exe)
 
+[Download Instinct 2 Maps from Connect IQ](https://apps.garmin.com/apps/2f516561-50bb-4fd1-bad5-9575b6c14e18)
+
 The builder runs on Windows x64 as a single EXE with the runtime included. It creates offline maps for the OpenMaps Instinct 2 beta.
 
 1. Choose **Download from Geofabrik** and select a country or smaller region, or open a local `.osm.pbf` or `.osm` extract. The builder opens the file after the download finishes. Click the map centre and start with a 2 × 2 km square.
