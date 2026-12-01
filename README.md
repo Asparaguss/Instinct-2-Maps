@@ -9,6 +9,6 @@ The builder runs on Windows x64 as a single EXE with the runtime included. It cr
 1. Choose **Download from Geofabrik** and select a country or smaller region, or open a local `.osm.pbf` or `.osm` extract. The builder opens the file after the download finishes. Click the map centre and start with a 2 × 2 km square.
 2. Select **Export pack ZIP**. Upload the ZIP to a [Cloudflare Pages Direct Upload project](https://developers.cloudflare.com/pages/get-started/direct-upload/#drag-and-drop).
 3. Paste the public Pages address into the builder and select **Check and copy manifest URL**.
-4. In Connect IQ, paste the URL into **Offline vector pack URL (HTTPS)** and save the setting. After it syncs, choose **Get maps** in the OpenMaps beta on the watch to start downloading. Once saved, the map works offline.
+4. In Connect IQ, paste the URL into **Offline vector pack URL (HTTPS)** and save the setting. After it syncs, choose **Get maps** in Instinct 2 Maps on the watch to start downloading. Once saved, the map works offline.
 
 [Get an OSM extract from Geofabrik](https://download.geofabrik.de/) · [OpenStreetMap data attribution](https://www.openstreetmap.org/copyright) · [Bundled .NET notices](DOTNET-NOTICES.txt)
