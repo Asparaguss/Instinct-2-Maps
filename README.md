@@ -17,13 +17,12 @@ chmod +x OpenMaps-I2-Pack-Builder-linux-x64.AppImage
 ./OpenMaps-I2-Pack-Builder-linux-x64.AppImage
 ```
 
-No Wine or separate .NET installation is required. A Linux graphical desktop is required. If FUSE is unavailable, including in WSLg, use:
+No Wine or separate .NET installation is required. A Linux graphical desktop is required. If FUSE is unavailable, use:
 
 ```sh
 ./OpenMaps-I2-Pack-Builder-linux-x64.AppImage --appimage-extract-and-run
 ```
 
-The Linux build was tested on Ubuntu 24.04 with WSL2/WSLg.
 
 ## Create and install a map
 
